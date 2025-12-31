@@ -1,0 +1,42 @@
+[
+  {
+    "id": "VAfDeBu6",
+    "title": "Cat",
+    "description": "on more additional cat",
+    "expense": 130,
+    "type": "cat",
+    "img": "img/cat.jpg",
+    "createdAt": "2025-11-16T20:54:02.684Z",
+    "updatedAt": "2025-11-16T20:54:02.684Z"
+  },
+  {
+    "id": "OrrWh7LN",
+    "title": "Parrot",
+    "description": "a simple parrot",
+    "expense": 50,
+    "type": "parrot",
+    "img": "img/parrot.jpg",
+    "createdAt": "2025-10-26T22:58:52.737Z",
+    "updatedAt": "2025-10-26T22:58:52.737Z"
+  },
+  {
+    "id": "CQejPyjI",
+    "title": "Dog",
+    "description": "A simple dog",
+    "expense": 130,
+    "type": "dog",
+    "img": "img/dog.jpg",
+    "createdAt": "2025-10-26T22:57:05.869Z",
+    "updatedAt": "2025-10-26T22:57:05.869Z"
+  },
+  {
+    "id": "6UPAKT-Q",
+    "title": "Cat",
+    "description": "A simple cat",
+    "expense": 120,
+    "type": "cat",
+    "img": "img/cat.jpg",
+    "createdAt": "2025-10-26T22:56:56.027Z",
+    "updatedAt": "2025-10-26T22:56:56.027Z"
+  }
+]
